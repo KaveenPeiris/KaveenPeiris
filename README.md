@@ -8,7 +8,7 @@
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=KaveenPeiris&label=PROFILE%20VIEWS&style=for-the-badge&color=00E5FF"/>
+<img src="C:\Users\MSI\Pictures\WhatsApp Image 2026-09-08 at 12.17.57 PM.jpeg">
 
 <img src="https://img.shields.io/github/followers/KaveenPeiris?label=FOLLOWERS&style=for-the-badge&color=5865F2"/>
 
